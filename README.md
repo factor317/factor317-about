@@ -43,7 +43,12 @@ factor317 is an umbrella project that ships small, focused applications with FAA
 │   ├── index.html       # factor317.com landing page (static HTML, no React)
 │   ├── factor317.html   # Additional static pages
 │   ├── faq.html
-│   ├── terms.html
+│   ├── terms.html          # redirects to /legal/terms/
+│   ├── legal/              # Legal Center (hub, terms, privacy)
+│   │   ├── index.html
+│   │   ├── legal.css
+│   │   ├── terms/index.html
+│   │   └── privacy/index.html
 │   └── logo.png
 ├── src/
 │   ├── components/      # Reusable UI components
@@ -60,6 +65,10 @@ factor317 is an umbrella project that ships small, focused applications with FAA
 ### Note on `public/index.html`
 
 The root landing page at [factor317.com](https://factor317.com) is a **self-contained static HTML file** with inline CSS and SVG. It intentionally uses no JavaScript or external assets for maximum portability and performance. The TanStack app's own routes (e.g. `src/routes/index.tsx`) remain available for in-app previews and dynamic features.
+
+### Legal Center
+
+Public legal documents live at [factor317.com/legal](https://www.factor317.com/legal/). See [docs/legal-integration.md](docs/legal-integration.md) for how to update dates, add policies, and keep footers in sync.
 
 ---
 
