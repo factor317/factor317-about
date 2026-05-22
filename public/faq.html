@@ -41,6 +41,8 @@
       .qa p:last-child { margin-bottom: 0; }
       footer.site-footer { padding: 2.5rem 0; border-top: 1px solid var(--color-rule); color: var(--color-fg-soft); font-size: 0.85rem; }
       footer .container { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+      footer a { color: var(--color-fg-muted); }
+      .footer-links { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
     </style>
   </head>
   <body>
@@ -50,7 +52,7 @@
         <nav class="nav">
           <a href="/">Home</a>
           <a href="faq.html">FAQ</a>
-          <a href="terms.html">Terms</a>
+          <a href="/legal/">Legal</a>
         </nav>
       </div>
     </header>
@@ -136,8 +138,12 @@
 
     <footer class="site-footer">
       <div class="container">
-        <span>© factor317. Built deliberately.</span>
-        <a href="mailto:info@factor317.com">info@factor317.com</a>
+        <span>© factor317</span>
+        <span class="footer-links">
+          <a href="/legal/terms/">Terms</a>
+          <a href="/legal/privacy/">Privacy</a>
+          <a href="mailto:info@factor317.com">info@factor317.com</a>
+        </span>
       </div>
     </footer>
   </body>
