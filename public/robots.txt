@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://factor317.com/sitemap.xml

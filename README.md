@@ -12,7 +12,7 @@ factor317 is an umbrella project that ships small, focused applications with FAA
 
 **Published apps:**
 - [Momentum](https://momentum.factor317.app) — meaningful habit tracking
-- [Wisdom Loop](https://wisdom.factor317.app) — reading & insight companion
+- [Wisdom Loop](https://wisdomloop.app) — capture, organize, and revisit ideas worth keeping
 - [Subscription Scope](https://subscope.factor317.app) — subscription management
 
 **In the pipeline:** OuttaMyMind, Pocket Ranger, The Transcript-Gatherer.
